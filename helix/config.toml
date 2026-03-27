@@ -1,0 +1,10 @@
+theme = "curzon"
+[editor]
+bufferline = "multiple"
+
+[editor.cursor-shape]
+insert = "bar"
+select = "underline"
+
+[editor.indent-guides]
+render = true
